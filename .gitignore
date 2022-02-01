@@ -205,3 +205,4 @@ FakesAssemblies/
 **/.vs/**
 /Source/MigrationBackup/**
 **/*.cso
+config.bat
